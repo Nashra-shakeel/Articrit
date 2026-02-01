@@ -1,0 +1,973 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|d:\\3rd semester\\dsa\\lab_project\\reviewapp\\reviewapp\\users\\ui\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\users\\ui\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\ui\\bookreview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\ui\\bookreview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\ui\\bookreview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\ui\\bookreview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\ui\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\users\\ui\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\dl\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\users\\dl\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\ui\\trendingposts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\ui\\trendingposts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\ui\\trendingposts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\ui\\trendingposts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\dl\\bookdatabasehelperdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\dl\\bookdatabasehelperdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\ui\\editprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\users\\ui\\editprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\ui\\createaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\users\\ui\\createaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\ui\\createaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\users\\ui\\createaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\ui\\signin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\users\\ui\\signin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\ui\\signin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\users\\ui\\signin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\ui\\feed1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\ui\\feed1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\ui\\completepost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\ui\\completepost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\ui\\frontpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\users\\ui\\frontpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\ui\\frontpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\users\\ui\\frontpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\ui\\forgetpassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\users\\ui\\forgetpassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\ui\\forgetpassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\users\\ui\\forgetpassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\ui\\editprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\users\\ui\\editprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\ui\\searching.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\ui\\searching.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\ui\\searching.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\ui\\searching.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\ui\\feed1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\ui\\feed1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\ui\\editpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\ui\\editpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\ui\\editpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\ui\\editpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\ui\\completepost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\ui\\completepost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\ui\\addcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\ui\\addcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\ui\\addcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\ui\\addcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\sessionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\sessionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\dl\\userll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\users\\dl\\userll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\dl\\userdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\users\\dl\\userdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\bl\\userbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\users\\bl\\userbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\bl\\usernodebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\users\\bl\\usernodebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\bl\\friendnodebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\users\\bl\\friendnodebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\bl\\friendll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\users\\bl\\friendll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\poststackdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\undo stack\\poststackdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\postnodebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\undo stack\\postnodebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\postdeletemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\undo stack\\postdeletemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\postactionbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\undo stack\\postactionbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\nsstackdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\undo stack\\nsstackdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\nsnodebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\undo stack\\nsnodebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\navigationstack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\undo stack\\navigationstack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\likestackdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\undo stack\\likestackdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\likenodebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\undo stack\\likenodebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\likemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\undo stack\\likemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\likeactionbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\undo stack\\likeactionbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\formdatabl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\undo stack\\formdatabl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\dl\\stackdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\dl\\stackdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\dl\\commentqueuedl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\dl\\commentqueuedl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\dl\\commentll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\dl\\commentll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\dl\\commentdatabasehelperdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\dl\\commentdatabasehelperdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\dl\\bookqueuedl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\dl\\bookqueuedl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\dl\\bookll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\dl\\bookll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\bl\\stacknodebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\bl\\stacknodebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\bl\\commentnodebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\bl\\commentnodebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\bl\\commentbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\bl\\commentbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\bl\\bookreviewbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\bl\\bookreviewbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\bl\\booknodebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\reviews\\bl\\booknodebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\ui\\profile.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\users\\ui\\profile.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4D3680B-3E4C-4FF3-B6B6-ED67A3234190}|reviewapp\\reviewapp.csproj|solutionrelative:reviewapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookReview.cs [Design]",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\BookReview.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\UI\\BookReview.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\BookReview.cs [Design]",
+              "RelativeToolTip": "reviewapp\\reviews\\UI\\BookReview.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T13:26:52.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookReview.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\BookReview.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\UI\\BookReview.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\BookReview.cs",
+              "RelativeToolTip": "reviewapp\\reviews\\UI\\BookReview.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwEcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T13:35:28.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Profile.cs [Design]",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\Profile.cs",
+              "RelativeDocumentMoniker": "reviewapp\\users\\UI\\Profile.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\Profile.cs [Design]",
+              "RelativeToolTip": "reviewapp\\users\\UI\\Profile.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:52:29.038Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "trendingPosts.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\trendingPosts.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\UI\\trendingPosts.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\trendingPosts.cs",
+              "RelativeToolTip": "reviewapp\\reviews\\UI\\trendingPosts.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:51:55.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\DL\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "reviewapp\\users\\DL\\DatabaseHelper.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\DL\\DatabaseHelper.cs",
+              "RelativeToolTip": "reviewapp\\users\\DL\\DatabaseHelper.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAuwDMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:44:01.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Profile.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\Profile.cs",
+              "RelativeDocumentMoniker": "reviewapp\\users\\UI\\Profile.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\Profile.cs",
+              "RelativeToolTip": "reviewapp\\users\\UI\\Profile.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADIAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T18:55:38.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "trendingPosts.cs [Design]",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\trendingPosts.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\UI\\trendingPosts.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\trendingPosts.cs [Design]",
+              "RelativeToolTip": "reviewapp\\reviews\\UI\\trendingPosts.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:49:49.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "bookDatabaseHelperDL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\DL\\bookDatabaseHelperDL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\DL\\bookDatabaseHelperDL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\DL\\bookDatabaseHelperDL.cs",
+              "RelativeToolTip": "reviewapp\\reviews\\DL\\bookDatabaseHelperDL.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAswCkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T15:59:17.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EditProfile.cs [Design]",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\EditProfile.cs",
+              "RelativeDocumentMoniker": "reviewapp\\users\\UI\\EditProfile.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\EditProfile.cs [Design]",
+              "RelativeToolTip": "reviewapp\\users\\UI\\EditProfile.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T19:30:39.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateAccount.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\CreateAccount.cs",
+              "RelativeDocumentMoniker": "reviewapp\\users\\UI\\CreateAccount.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\CreateAccount.cs",
+              "RelativeToolTip": "reviewapp\\users\\UI\\CreateAccount.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAwwFAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T19:29:45.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateAccount.cs [Design]",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\CreateAccount.cs",
+              "RelativeDocumentMoniker": "reviewapp\\users\\UI\\CreateAccount.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\CreateAccount.cs [Design]",
+              "RelativeToolTip": "reviewapp\\users\\UI\\CreateAccount.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:37:13.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SignIn.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\SignIn.cs",
+              "RelativeDocumentMoniker": "reviewapp\\users\\UI\\SignIn.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\SignIn.cs",
+              "RelativeToolTip": "reviewapp\\users\\UI\\SignIn.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAswBwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T19:30:01.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SignIn.cs [Design]",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\SignIn.cs",
+              "RelativeDocumentMoniker": "reviewapp\\users\\UI\\SignIn.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\SignIn.cs [Design]",
+              "RelativeToolTip": "reviewapp\\users\\UI\\SignIn.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:25:42.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Feed1.cs [Design]",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\Feed1.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\UI\\Feed1.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\Feed1.cs [Design]",
+              "RelativeToolTip": "reviewapp\\reviews\\UI\\Feed1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T09:24:36.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CompletePost.cs [Design]",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\CompletePost.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\UI\\CompletePost.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\CompletePost.cs [Design]",
+              "RelativeToolTip": "reviewapp\\reviews\\UI\\CompletePost.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T12:05:28.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FrontPage.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\FrontPage.cs",
+              "RelativeDocumentMoniker": "reviewapp\\users\\UI\\FrontPage.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\FrontPage.cs",
+              "RelativeToolTip": "reviewapp\\users\\UI\\FrontPage.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAiwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T13:45:51.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FrontPage.cs [Design]",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\FrontPage.cs",
+              "RelativeDocumentMoniker": "reviewapp\\users\\UI\\FrontPage.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\FrontPage.cs [Design]",
+              "RelativeToolTip": "reviewapp\\users\\UI\\FrontPage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T19:42:41.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ForgetPassword.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\ForgetPassword.cs",
+              "RelativeDocumentMoniker": "reviewapp\\users\\UI\\ForgetPassword.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\ForgetPassword.cs",
+              "RelativeToolTip": "reviewapp\\users\\UI\\ForgetPassword.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAkwFoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T21:03:11.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ForgetPassword.cs [Design]",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\ForgetPassword.cs",
+              "RelativeDocumentMoniker": "reviewapp\\users\\UI\\ForgetPassword.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\ForgetPassword.cs [Design]",
+              "RelativeToolTip": "reviewapp\\users\\UI\\ForgetPassword.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T20:58:45.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EditProfile.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\EditProfile.cs",
+              "RelativeDocumentMoniker": "reviewapp\\users\\UI\\EditProfile.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\EditProfile.cs",
+              "RelativeToolTip": "reviewapp\\users\\UI\\EditProfile.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAwwJ8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T21:50:13.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Searching.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\Searching.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\UI\\Searching.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\Searching.cs",
+              "RelativeToolTip": "reviewapp\\reviews\\UI\\Searching.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T15:24:50.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Searching.cs [Design]",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\Searching.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\UI\\Searching.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\Searching.cs [Design]",
+              "RelativeToolTip": "reviewapp\\reviews\\UI\\Searching.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T14:54:44.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Feed1.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\Feed1.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\UI\\Feed1.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\Feed1.cs",
+              "RelativeToolTip": "reviewapp\\reviews\\UI\\Feed1.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAmwBsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T09:28:15.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EditPost.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\EditPost.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\UI\\EditPost.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\EditPost.cs",
+              "RelativeToolTip": "reviewapp\\reviews\\UI\\EditPost.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAkwGkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:32:10.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EditPost.cs [Design]",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\EditPost.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\UI\\EditPost.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\EditPost.cs [Design]",
+              "RelativeToolTip": "reviewapp\\reviews\\UI\\EditPost.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T22:30:56.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CompletePost.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\CompletePost.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\UI\\CompletePost.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\CompletePost.cs",
+              "RelativeToolTip": "reviewapp\\reviews\\UI\\CompletePost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T12:17:59.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AddComment.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\AddComment.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\UI\\AddComment.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\AddComment.cs",
+              "RelativeToolTip": "reviewapp\\reviews\\UI\\AddComment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T13:01:16.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AddComment.cs [Design]",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\AddComment.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\UI\\AddComment.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\UI\\AddComment.cs [Design]",
+              "RelativeToolTip": "reviewapp\\reviews\\UI\\AddComment.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T12:55:34.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SessionManager.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\SessionManager.cs",
+              "RelativeDocumentMoniker": "reviewapp\\SessionManager.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\SessionManager.cs",
+              "RelativeToolTip": "reviewapp\\SessionManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T18:48:37.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "userLL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\DL\\userLL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\users\\DL\\userLL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\DL\\userLL.cs",
+              "RelativeToolTip": "reviewapp\\users\\DL\\userLL.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAADwvw0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T18:41:57.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "userDL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\DL\\userDL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\users\\DL\\userDL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\DL\\userDL.cs",
+              "RelativeToolTip": "reviewapp\\users\\DL\\userDL.cs",
+              "ViewState": "AgIAAGcBAAAAAAAAAAAswGQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T20:33:46.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "userBL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\BL\\userBL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\users\\BL\\userBL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\BL\\userBL.cs",
+              "RelativeToolTip": "reviewapp\\users\\BL\\userBL.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T20:28:20.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "userNodeBL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\BL\\userNodeBL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\users\\BL\\userNodeBL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\BL\\userNodeBL.cs",
+              "RelativeToolTip": "reviewapp\\users\\BL\\userNodeBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T18:39:31.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "friendNodeBL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\BL\\friendNodeBL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\users\\BL\\friendNodeBL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\BL\\friendNodeBL.cs",
+              "RelativeToolTip": "reviewapp\\users\\BL\\friendNodeBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T10:42:54.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "friendLL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\BL\\friendLL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\users\\BL\\friendLL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\BL\\friendLL.cs",
+              "RelativeToolTip": "reviewapp\\users\\BL\\friendLL.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwMAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T10:43:05.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "PostStackDL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\PostStackDL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\undo stack\\PostStackDL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\PostStackDL.cs",
+              "RelativeToolTip": "reviewapp\\undo stack\\PostStackDL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T09:16:51.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "PostNodeBL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\PostNodeBL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\undo stack\\PostNodeBL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\PostNodeBL.cs",
+              "RelativeToolTip": "reviewapp\\undo stack\\PostNodeBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T09:17:19.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "PostDeleteManager.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\PostDeleteManager.cs",
+              "RelativeDocumentMoniker": "reviewapp\\undo stack\\PostDeleteManager.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\PostDeleteManager.cs",
+              "RelativeToolTip": "reviewapp\\undo stack\\PostDeleteManager.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAmwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T07:19:44.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PostActionBL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\PostActionBL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\undo stack\\PostActionBL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\PostActionBL.cs",
+              "RelativeToolTip": "reviewapp\\undo stack\\PostActionBL.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T09:16:34.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "NSstackDL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\NSstackDL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\undo stack\\NSstackDL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\NSstackDL.cs",
+              "RelativeToolTip": "reviewapp\\undo stack\\NSstackDL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwCsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T09:55:55.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "NSnodeBL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\NSnodeBL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\undo stack\\NSnodeBL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\NSnodeBL.cs",
+              "RelativeToolTip": "reviewapp\\undo stack\\NSnodeBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T09:55:43.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "NavigationStack.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\NavigationStack.cs",
+              "RelativeDocumentMoniker": "reviewapp\\undo stack\\NavigationStack.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\NavigationStack.cs",
+              "RelativeToolTip": "reviewapp\\undo stack\\NavigationStack.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T06:23:18.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "LikeStackDL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\LikeStackDL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\undo stack\\LikeStackDL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\LikeStackDL.cs",
+              "RelativeToolTip": "reviewapp\\undo stack\\LikeStackDL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T06:31:51.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "LikeNodeBL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\LikeNodeBL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\undo stack\\LikeNodeBL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\LikeNodeBL.cs",
+              "RelativeToolTip": "reviewapp\\undo stack\\LikeNodeBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T06:31:40.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "LikeManager.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\LikeManager.cs",
+              "RelativeDocumentMoniker": "reviewapp\\undo stack\\LikeManager.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\LikeManager.cs",
+              "RelativeToolTip": "reviewapp\\undo stack\\LikeManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T06:42:42.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "LikeActionBL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\LikeActionBL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\undo stack\\LikeActionBL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\LikeActionBL.cs",
+              "RelativeToolTip": "reviewapp\\undo stack\\LikeActionBL.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAowAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T06:26:43.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "FormDataBL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\FormDataBL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\undo stack\\FormDataBL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\undo stack\\FormDataBL.cs",
+              "RelativeToolTip": "reviewapp\\undo stack\\FormDataBL.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T10:19:08.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "StackDL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\DL\\StackDL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\DL\\StackDL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\DL\\StackDL.cs",
+              "RelativeToolTip": "reviewapp\\reviews\\DL\\StackDL.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAAD0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T14:38:16.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "CommentQueueDL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\DL\\CommentQueueDL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\DL\\CommentQueueDL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\DL\\CommentQueueDL.cs",
+              "RelativeToolTip": "reviewapp\\reviews\\DL\\CommentQueueDL.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAtwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T12:44:01.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "CommentLL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\DL\\CommentLL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\DL\\CommentLL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\DL\\CommentLL.cs",
+              "RelativeToolTip": "reviewapp\\reviews\\DL\\CommentLL.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T12:43:16.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "CommentDatabaseHelperDL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\DL\\CommentDatabaseHelperDL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\DL\\CommentDatabaseHelperDL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\DL\\CommentDatabaseHelperDL.cs",
+              "RelativeToolTip": "reviewapp\\reviews\\DL\\CommentDatabaseHelperDL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T12:48:52.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "bookQueueDL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\DL\\bookQueueDL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\DL\\bookQueueDL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\DL\\bookQueueDL.cs",
+              "RelativeToolTip": "reviewapp\\reviews\\DL\\bookQueueDL.cs",
+              "ViewState": "AgIAAAIBAAAAAAAAAAAswCoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T15:50:27.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "bookLL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\DL\\bookLL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\DL\\bookLL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\DL\\bookLL.cs",
+              "RelativeToolTip": "reviewapp\\reviews\\DL\\bookLL.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAIwG4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T15:34:44.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "StackNodeBL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\BL\\StackNodeBL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\BL\\StackNodeBL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\BL\\StackNodeBL.cs",
+              "RelativeToolTip": "reviewapp\\reviews\\BL\\StackNodeBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T14:37:14.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "CommentNodeBL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\BL\\CommentNodeBL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\BL\\CommentNodeBL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\BL\\CommentNodeBL.cs",
+              "RelativeToolTip": "reviewapp\\reviews\\BL\\CommentNodeBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T12:42:26.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "CommentBL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\BL\\CommentBL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\BL\\CommentBL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\BL\\CommentBL.cs",
+              "RelativeToolTip": "reviewapp\\reviews\\BL\\CommentBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T12:41:59.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "bookReviewBL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\BL\\bookReviewBL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\BL\\bookReviewBL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\BL\\bookReviewBL.cs",
+              "RelativeToolTip": "reviewapp\\reviews\\BL\\bookReviewBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T15:32:50.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "bookNodeBL.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\BL\\bookNodeBL.cs",
+              "RelativeDocumentMoniker": "reviewapp\\reviews\\BL\\bookNodeBL.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\reviews\\BL\\bookNodeBL.cs",
+              "RelativeToolTip": "reviewapp\\reviews\\BL\\bookNodeBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T15:33:50.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Profile.Designer.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\Profile.Designer.cs",
+              "RelativeDocumentMoniker": "reviewapp\\users\\UI\\Profile.Designer.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\users\\UI\\Profile.Designer.cs",
+              "RelativeToolTip": "reviewapp\\users\\UI\\Profile.Designer.cs",
+              "ViewState": "AgIAAD0BAAAAAAAAAAAewFABAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T20:16:56.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\Program.cs",
+              "RelativeDocumentMoniker": "reviewapp\\Program.cs",
+              "ToolTip": "D:\\3rd Semester\\DSA\\lab_project\\reviewapp\\reviewapp\\Program.cs",
+              "RelativeToolTip": "reviewapp\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAQwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T21:56:06.957Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
